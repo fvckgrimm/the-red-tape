@@ -1,3 +1,5 @@
+> this whole readme is AI generated, I burned a forest and deprived a small village of water for it to make some reddit tier shit
+
 # 🚀 The Red Tape: GitHub Simp-lifier
 ### "Because apparently, scrolling is a high-level skill."
 
