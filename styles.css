@@ -1,0 +1,50 @@
+.troll-download-btn {
+    background: linear-gradient(to bottom, #2ecc71, #27ae60) !important;
+    border: 4px solid #ffffff !important;
+    border-radius: 50px !important;
+    color: white !important;
+
+    display: block !important;
+    margin: 20px auto 30px auto !important;
+    width: fit-content !important;
+    clear: both !important;
+
+    font-family: "Comic Sans MS", cursive, sans-serif !important;
+    font-size: 26px !important;
+    font-weight: bold !important;
+    padding: 18px 50px !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    text-transform: uppercase !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4) !important;
+    cursor: pointer !important;
+    animation: pulse 1.5s infinite;
+    z-index: 999;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    50% {
+        transform: scale(1.03);
+        box-shadow: 0 12px 35px rgba(46, 204, 113, 0.5);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+}
+
+.highlight-asset {
+    background-color: #ffff00 !important;
+    border: 3px dashed #ff0000 !important;
+    color: black !important;
+    padding: 10px !important;
+    font-weight: bold !important;
+    display: inline-block !important;
+    margin: 10px 0 !important;
+}
